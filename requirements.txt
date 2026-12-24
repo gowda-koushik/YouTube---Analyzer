@@ -1,0 +1,4 @@
+﻿agno==3.0.10
+streamlit==1.64.0
+python-dotenv==1.2.3
+groq==1.7.0
